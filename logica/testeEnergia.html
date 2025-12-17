@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>
+  body {
+    justify-content: center;
+    text-align: center;
+    background-color: rgb(48, 133, 194);
+  }
+</style>
+
+<body>
+  <button onclick="Luz()">💲⚡VEJA AQUI AS SUAS INFORMAÇÕES!!⚡💸</button>
+
+  <script>
+    function pulaLinha() {
+      document.write("<br><br>");
+    }
+    function mostra(frase) {
+      document.write(frase);
+      pulaLinha();
+    }
+    pulaLinha();
+    let nomeCliente = prompt("1- Por favor insira o nome do cliente: ");
+    pulaLinha();
+    let cidadeCliente = prompt("2- Insira a cidade do cliente: ");
+    pulaLinha();
+    let enderecoCliente = prompt("3- Agora insira a localização do cliente(RUA): ");
+    pulaLinha();
+    let cpCliente = prompt("4- Qual o CPF do cliente: ");
+    pulaLinha();
+    let gastoMesses = parseInt(prompt("5- Digite quantos R$ você consumiu nos ultimos  messes, (ex: setembro 350,00 + outubro 276,00)"));
+    pulaLinha();
+    let messHoje = parseInt(prompt("6- Qual o valor de energia gasto neste mês , (ex:120,00): "));
+    pulaLinha();
+    let mesAtual = parseInt(prompt("7- Agora por favor insira o tanto de Watts gasto pelo cliente no mês atual (ex:3000Watts): "));
+    pulaLinha();
+    let gastoWatts = parseInt(prompt("8- Quantas horas de Watts o cliente gastou no mês atual: "));
+    pulaLinha();
+    let energia2 = 0.97;
+
+    function Luz() {
+      document.write("NOME DO CLIENTE👨🏻: "  + nomeCliente + "<br>");
+    pulaLinha();
+      document.write("CIDADE DO CLIENTE📍:"   + cidadeCliente + "<br>");
+    pulaLinha();
+      document.write("ENDEREÇO DO CLIENTE🌎:  " + enderecoCliente + "<br>");
+     pulaLinha();
+      document.write("CPF DO CLIENTE🪪: " + cpCliente + "<br>");
+      pulaLinha();
+      document.write("CONSUMO DO CLIENTE NOS ÚLTIMOS MESSES💸: " + gastoMesses + "<br>");
+      pulaLinha();
+      document.write("CONSUMO DE WATTS NESSES ÚLTIMOS MESSES⚡: " + gastoMesses / energia2 + "<br>");
+     pulaLinha();
+      document.write("WATTS GASTOS NO MÊS PELO CLIENTE⚡: " + mesAtual / energia2 + "<br>");
+     
+      let mes1 = confirm("Gostaria de ver o historico?");
+      if (mes1 == true) {
+        for (let i = 0; i < 13; i++) {
+          let confirmacao = confirm("Quer adicionar mais ao historico?")
+          if (confirmacao == true) {
+            let nomeMes = prompt("Digite o mes que deseja?");
+            let valorMes = parseFloat(prompt("Digite o valor:"));
+            document.write(" <br> MES PELO CLIENTE📅:" + nomeMes + "<br> VALOR DO MES💸:" + "R$" + valorMes + "<br>");
+          } else {
+            alert("Você não quer ver o historico de outros meses");
+            break
+          }
+        }
+      pulaLinha();
+      document.write("QUANTOS WATTS O CLIENTE GASTOU NESSAS HORAS⚡: " + gastoWatts * energia2 );
+     pulaLinha();
+      document.write("VALOR QUE IRÁ PAGAR ESTE MÊS💸: " + messHoje * energia2);
+      }
+    }
+  </script>
+</body>
+
+</html>

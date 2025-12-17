@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário Vitor Hugo</title>
+</head>
+<body>
+    <h1>Exemplos de Formulário em HTML</h1>
+    <h3>Exemplo 01</h3>
+     <form method="get" action="envio_dados.php">
+        <input type="text" name="nome" placeholder="Nome">
+        <input type="e-mail" name="email" placeholder="Email">
+        <input type="date" name="data">
+        <input type="tel" name="usertel" placeholder="Celular">
+        <input type="password" name="senha" placeholder="Senha">
+        <input type="submit" name="enviar" value="Cadastrar" type="button"  onclick="msg()" >
+      </form>
+      <br><br>
+
+      <h3>Exemplo 02</h3>
+      <form>
+            <textarea>"Texto livre"</textarea>
+        </form>
+        <br><br>
+
+        <h3>Exemplo 03</h3>
+         <fieldset>
+        <legend>Formulário</legend>
+        Nome: <input type="text" name="nome" placeholder="">
+        <br><br>
+        Sexo: <input type="radio" name="genero" >Masculino <input type="radio" name="genero">Feminino
+        <br><br>
+        País: <select name="Lista" id="Lista">
+          <option>Selecione uma opção</option>
+            <option>Brasil</option>
+            <option>Alemanha</option>
+            <option>E.U.A</option>
+            <option>França</option>
+         </select>
+         <br><br>
+         Mensagem:  <form>
+        <textarea></textarea>
+        </form>
+        <br>
+          <form>
+        <input type="checkbox" name="newsletter" value="newsletter1">Assinar Newsletter?
+        <br>
+        <input type="submit" value="Enviar">
+        <br>
+   </fieldset>
+
+
+        <br>
+        <h3>Exemplo 04</h3>
+         <form>
+         <input type="search" name="q"><input type="button" value="Clique para pesquisar" onclick="msg()">
+        </form>
+        <script>
+            function msg(){
+                alert("Você enviou o formulário!!");
+            }
+        </script>
+</body>
+</html>

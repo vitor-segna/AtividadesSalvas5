@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOJA DE SUPLEMENTOS💪🏻</title>
+</head>
+<style>
+    body {
+        justify-content: center;
+        text-align: center;
+        background-color: rgb(189, 105, 49);
+    
+    }
+    button{
+      cursor: pointer;
+    }
+    
+</style>
+    
+<body>
+       NOVA LOJA INAUGURADA DE SUPLEMENTOS 💪🏻👊🏻
+    <img src="https://assets.multiplan.com.br/Multiplan/filer_public/c7/8b/c78b1245-82bd-4478-b988-d1decf0db5ce/kfit03.jpg?ims=x800" width="55%"/>
+    <img src="https://assets.multiplan.com.br/Multiplan/filer_public/13/99/1399fc9a-df11-410d-8585-fa9ff8680965/kfit02.jpg?ims=x800" width="50%"/>
+     <button onclick="Suplementos()">CLIQUE AQUI E FAÇA O SEU PEDIDO💪🏻🫵🏻</button>
+  
+
+<script>
+function pulaLinha() {
+      document.write("<br><br>");
+    }
+    function mostra(frase) {
+      document.write(frase);
+    }
+   alert("💪🏻Olá seja bem vindo(a) a nova loja de SUPLEMENTOS💪🏻");
+  function Suplementos(){
+    let nomeCliente = prompt("Qual o seu nome?");
+      if (!nomeCliente) {
+        alert("Nome não informado. Compra cancelada.");
+        return;
+      }
+         const Suplementos = {
+        1: {nomeCliente: "CREATINA", preco: 80},
+        2: {nomeCliente: "PRÉ-TREINO" , preco: 50},
+        3: {nomeCliente: "WHEY PROTEIN", preco: 90},
+        4: {nomeCliente: "HIPER CALÓRICO", preco: 60},
+        5: {nomeCliente: "ISOPROTEIN", preco: 100},
+        6: {nomeCliente: "OMÊGA 3", preco: 35},
+        7: {nomeCliente: "CAFEINA", preco: 79},
+      };
+        let total = 0 ;
+        alert("ESSES SÃO OS NOSSOS SUPLEMENTOS:🍶");
+    while(true){
+     let escolhas = prompt(" 1-CREATINA - R$ 80\n" +
+      " 2-PRÉ-TREINO - R$ 50\n" +
+      " 3-WHEY PROTEIN - R$ 90\n" +
+      " 4-HIPER CALÓRICO - R$ 60\n" +
+      " 5-ISOPROTEIN- R$ 100\n" +
+      " 6-OMÊGA 3- R$ 35\n" +
+      " 7-CAFEINA - R$ 79 \n" +
+      "Digite 'sair' para parar de aparecer opções");
+
+      if (escolhas === "sair"){
+        break;
+      }
+      let produtos = Suplementos [escolhas];
+      if(produtos){
+        total+=produtos.preco;
+        alert(`${produtos.nomeCliente} adicionado! Total até agora: R$${total}`);
+      }else{
+        alert("Essa opção está inválida, por favor tente novamente!!");
+      }
+      }
+
+      if(total=== 0){
+      alert("Você não comprou nenhum suplemento!!");
+      return;
+      }
+       alert(`Total da compra foi de: R${total}`);
+
+       let parcelas= prompt("Você deseja parcelar essa compra em quantas vezes?(1, 2, 3)/avista é só apertar 'ok'");
+       parcelas= parseInt=(parcelas);
+
+       if (parcelas >= 1 && parcelas <= 3){
+        let valorParcela = (total / parcelas).toFixed(2);
+        alert(`A compra foi parcelada em: ${parcelas}x de R$${valorParcela}`);
+       }else{
+         alert("Número de parcelas inválido. Compra finalizada à vista.");
+      }
+       
+      alert(`Obrigado pela compra, ${nomeCliente}! 💪🏻`);
+       }
+     
+
+
+</script> 
+</body>
+</html>

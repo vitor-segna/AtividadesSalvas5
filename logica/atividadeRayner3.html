@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 3 do Rayner : Dados RG</title>
+</head>
+<body>
+<script>
+
+function pulaLinha(){
+document.write("<br><br>");
+}
+function mostra(frase){
+document.write(frase);
+}
+let nome = prompt("Digite seu nome");
+let escrever = prompt("Digite Sim se você for Alfabetizado");
+let data = prompt("Digite sua data de nascimento" + "OBS:Digite usando // ex:28/10/2008")
+let cpf = prompt("Digite seu cpf");
+let validade = prompt("Digite a data de expedição ");
+let nascimento = data.split("/");
+let nasceu = nascimento[2]
+let nascido = parseInt(nascimento);
+let parido = 2025 - nasceu;
+document.write(nome + " essa são as suas informações: " + "<br>");
+document.write("Alfabetizado =" + escrever + "<br>");
+document.write("Sua data de nascimento = " + data + "<br>");
+document.write("Seu CPF = " + cpf + "<br>");
+document.write("A data de expedição e = " + validade);     
+if (parido >= 18) {
+document.getElementById("aaa").innerHTML="Parabéns Você pode tirar sua CNH(Carteira De Motorista)";     
+} else {
+document.getElementById("aaa").innerHTML="Infelizmente Você não pode tirar a CNH(Carteira de Motorista)";
+}
+if (escrever != "Sim") {
+document.getElementById("aaa").innerHTML="<br>" + "Você Não pode tirar a CNH(Carteira de motorista) pois voce nao e alfabetizado";
+}
+if (cpf.length != 11) {
+document.getElementById("aaa").innerHTML="<br>" + "Você Não pode tirar CNH(Carteira de motorista) pois seu CPF esta errado";
+}
+        
+</script>   
+</body>!
+</html>

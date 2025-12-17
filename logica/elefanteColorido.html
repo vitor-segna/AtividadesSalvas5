@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo do Elefante Colorido</title>
+    <style>
+        body{
+            text-align: center;
+            background-color: rgb(235, 157, 14);
+        }
+    </style>
+</head>
+<body>
+    <script>
+        alert("Bem-vindo ao jogo do Elefante Colorido!");
+
+        let nome1 = prompt("Digite o nome do Jogador 1:");
+        let nome2 = prompt("Digite o nome do Jogador 2:");
+
+        alert("Serão até 3 rodadas!");
+        alert("Cores: 1 - Vermelho, 2 - Laranja, 3 - Rosa, 4 - Azul, 5 - Branco, 6 - Roxo, 7 - Verde");
+
+        let pontos1 = 0;
+        let pontos2 = 0;
+
+        // função para sortear a cor
+        function sortearCor() {
+            return Math.floor(Math.random() * 7) + 1;
+        }
+
+        // função para mostrar o placar e encerrar
+        function encerrarJogo(motivo) {
+            document.write("Jogo encerrado: " + motivo);
+            document.write(nome1 + " fez " + pontos1 + " ponto(s)<br>");
+            document.write(nome2 + " fez " + pontos2 + " ponto(s)");
+        }
+
+        // loop de até 3 rodadas
+        for (let rodada = 1; rodada <= 3; rodada++) {
+            let cor = sortearCor();
+            alert("Rodada " + rodada + " - A cor sorteada foi: " + cor);
+            
+            let resp1 = prompt(nome1 + ", você tem essa cor? (sim ou nao)");
+            let resp2 = prompt(nome2 + ", você tem essa cor? (sim ou nao)");
+
+            if (resp1 === "sim") {
+                pontos1++;
+            }
+
+            if (resp2 === "sim") {
+                pontos2++;
+            }
+
+            if (resp1 === "nao" && resp2 === "nao") {
+                encerrarJogo("Ambos disseram não<br>");
+                break;
+            } else if (resp1 === "nao" || resp2 === "nao") {
+                encerrarJogo("Um dos jogadores disse não<br>");
+                break;
+            }
+
+            // se for a última rodada e ninguém disse "não"
+            if (rodada === 3) {
+                document.write("Fim das 3 rodadas!");
+                document.write(nome1 + " fez " + pontos1 + " ponto(s)<br>");
+                document.write(nome2 + " fez " + pontos2 + " ponto(s)");
+
+                if (pontos1 > pontos2) {
+                    document.write("<br>Parabéns " + nome1 + ", você ganhou!");
+                } else if (pontos2 > pontos1) {
+                    document.write("<br>Parabéns " + nome2 + ", você ganhou!");
+                } else {
+                    document.write("Empate!");
+                }
+            }
+        }
+    </script>
+</body>
+</html>

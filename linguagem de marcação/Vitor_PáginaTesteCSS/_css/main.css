@@ -1,0 +1,56 @@
+body{
+    text-align: center;
+}
+
+h1 {
+    text-align: center;
+    font-family: verdana;
+}
+img {
+ width: 170px;
+ height: 200%;
+}
+.qu{
+    font-size: 2opx;
+}
+
+.qo{
+    background-color:rgb(124, 199, 242);
+}
+.io{
+    color: rgb(255, 0, 247);
+    font-family: Verdana;
+    font-family: i;
+}
+.ii{
+    text-decoration: underline;
+    border:2px solid olive;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.oo{
+  color: green;
+  text-decoration: underline;
+  border: 2px solid olive;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+}
+.tu{
+    background-color: rgb(185, 125, 254);
+    color: rgb(250, 141, 17);
+    font-size: 40px;
+}
+.ui{
+    font-size: 20px;
+}
+
+h2{
+    text-align: center;
+    color: coral;
+    font-family: Arial;
+}
+hr{
+ height: 10px;     
+ font-weight: 100;
+ background-color: black;
+}
+
+

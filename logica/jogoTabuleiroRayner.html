@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jogo de Tabuleiro Adivinha</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+text-align: center;
+background-color: rgb(199, 110, 51);
+color: white;
+}
+
+h1 {
+margin-top: 20px;
+}
+
+#placar {
+display: none;
+margin-top: 20px;
+}
+
+button {
+padding: 10px 20px;
+font-size: 16px;
+cursor: pointer;
+margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+<h1>Jogo de Adivinhação</h1>
+<div id="placar">
+<h2>Resultado Final</h2>
+<div id="resultado"></div>
+</div>
+<button id="mostrarPlacar" style="display: none;" onclick="mostrarPlacar()">Mostrar Placar</button>
+
+<script>
+function solicitarNumero(mensagem, max, min = 1) {
+let num;
+do {
+num = parseInt(prompt(mensagem));
+} while (isNaN(num) || num < min || num > max);        
+return num; 
+} 
+ 
+alert("Bem-vindo ao jogo de adivinhação! O número está escondido em uma grade de 50x50 (total de 2500 posições). Cada jogador terá até 10 tentativas.");
+
+const totalJogadores = solicitarNumero("Quantos jogadores irão jogar? (2 a 5)", 5, 2);                     
+const jogadores = [];                               
+    
+for (let i = 0; i < totalJogadores; i++) {                   
+const nome = prompt(`Digite o nome do Jogador ${i + 1}:`);         
+jogadores.push({ nome: nome, venceu: false });            
+}                       
+           
+const colunaSecreta = Math.floor(Math.random() * 50) + 1;     
+const linhaSecreta = Math.floor(Math.random() * 50) + 1;             
+
+console.log("DEBUG: Posição secreta é Coluna " + colunaSecreta + ", Linha " + linhaSecreta);
+
+let rodada;
+for (rodada = 1; rodada <= 10; rodada++) {
+let todosVenceram = true;
+
+for (let i = 0; i < jogadores.length; i++) {
+if (jogadores[i].venceu) continue;
+
+todosVenceram = false;
+alert(`Tentativa ${rodada} de 10 para ${jogadores[i].nome}`);
+const coluna = solicitarNumero(`${jogadores[i].nome}, escolha uma coluna (1-50):`, 50);
+const linha = solicitarNumero(`${jogadores[i].nome}, escolha uma linha (1-50):`, 50);
+
+if (coluna === colunaSecreta && linha === linhaSecreta) {
+alert(`Parabéns ${jogadores[i].nome}! Você encontrou o número escondido!`);
+jogadores[i].venceu = true;
+} else {
+alert(`${jogadores[i].nome}, não foi dessa vez. Continue tentando!`);
+}
+}
+
+if (todosVenceram) {
+break;
+}
+}
+
+document.getElementById("mostrarPlacar").style.display = "inline-block";
+
+function mostrarPlacar() {
+const resultadoDiv = document.getElementById("resultado");
+const vencedores = jogadores.filter(j => j.venceu);
+
+resultadoDiv.innerHTML = "";
+
+if (vencedores.length > 0) {
+vencedores.forEach(j => {
+resultadoDiv.innerHTML += `<p>${j.nome} acertou!</p>`;
+});
+} else {
+resultadoDiv.innerHTML = "<p>Ninguém acertou o número escondido🥴</p>";
+}
+
+document.getElementById("placar").style.display = "block";
+}
+
+
+
+
+
+</script>
+</body>
+
+</html>

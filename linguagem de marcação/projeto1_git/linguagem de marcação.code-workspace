@@ -1,0 +1,40 @@
+{
+	"folders": [
+		{
+			"name": "linguagem de marcação",
+			"path": "D:/VITOR SEGNA TDS/linguagem de marcação"
+		},
+		{
+			"name": "estudos7.css",
+			"path": "D:/VITOR SEGNA TDS/estudos7.css"
+		},
+		{
+			"name": "CSS_estudos",
+			"path": "D:/VITOR SEGNA TDS/CSS_estudos"
+		},
+		{
+			"name": "exemploAula",
+			"path": "D:/VITOR SEGNA TDS/linguagem de marcação/exemploAula"
+		},
+		{
+			"name": "Vitor_menu",
+			"path": "D:/VITOR SEGNA TDS/Vitor_menu"
+		},
+		{
+			"name": "Vitor_menu2",
+			"path": "D:/VITOR SEGNA TDS/Vitor_menu2"
+		},
+		{
+			"path": "D:/VITOR SEGNA TDS/Vitor_senna"
+		},
+		{
+			"path": "../../../../xampp/htdocs/aulaPHP1"
+		},
+		{
+			"path": "../projeto_git"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Vitor_menu"
+	}
+}

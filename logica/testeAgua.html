@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+      justify-content: center;
+      text-align: center;
+      background-color: rgb(40, 73, 194);
+    }
+  </style>
+<body>
+    <button onclick="Agua()">Veja aqui as suas informações e as NOSSAS!!</button>
+    <button id = "Dados"  onclick="Dados()">Veja aqui os seus Dados de água!!</button>
+    
+<script>
+   function pulaLinha(){
+    document.write("<br><br>");
+ }
+ function mostra(frase) {
+ document.write(frase);
+ pulaLinha();
+ }
+pulaLinha()
+ let nomeCliente = prompt("1- Por favor insira o seu nome? ");
+pulaLinha()
+ let cidadeCliente = prompt("2- Insira qual a sua cidade? ");
+ pulaLinha()
+ let enderecoCliente = prompt("3- Agora ensira qual é o seu endereço? =(rua) ");
+ pulaLinha()
+ let bairroCliente = prompt("4- Insira qual é o seu bairro? ");
+ pulaLinha()
+ let idHidrometro = prompt("5- Por favor digite os números do seu Hidrômetro (os números que ficam no relógio)");
+ let n3 = idHidrometro / 1000;
+ let valor = n3 * 12;
+ pulaLinha()
+ let gastoMesses = parseInt(prompt("6- Digite quantos R$ você consumiu nos ultimos 2 messes, (ex: setembro R$350,00+outubro R$276,00)"));
+ pulaLinha()
+ let mesAtual = parseInt(prompt("7- Agora por favor insira seu gasto com água no mês atual "));
+ pulaLinha()
+ 
+ function Agua(){
+ mostra(" Nome Empresa: SENEV");
+ pulaLinha()
+ mostra(" Rua Empresa: R. Pernambuco, 4313 - Patrimonio Novo, Votuporanga ");
+ pulaLinha()
+ mostra(" Telefone Empresa:  (17) 3405-9195");
+ pulaLinha()
+ mostra("CNPJ Empresa:  72.962.806/0001-71");
+ pulaLinha()
+ mostra("Horário de Funcionamento: 07:30 até 18:30(pausa das: 11:30/13:00)");
+ pulaLinha()
+ document.write("Seu Nome: " + nomeCliente);
+ pulaLinha()
+ document.write("Sua Cidade: " + cidadeCliente);
+ pulaLinha()
+ document.write("Seu Endereço: " + enderecoCliente);
+ pulaLinha()
+ document.write("Seu Bairro: " + bairroCliente);
+ pulaLinha()
+ document.write("Seu Hidrometro: " + idHidrometro);
+ pulaLinha()
+ document.write("Seus gastos(2 messes): " + gastoMesses);
+ pulaLinha()
+ document.write("Seu gasto mes atual: " + mesAtual);
+ pulaLinha()
+ }
+
+ function Dados(){
+ let soma =  gastoMesses + mesAtual;
+ document.write("Seus últimos gastos foram: " + soma);
+ pulaLinha()
+ let mesEsgoto = mesAtual / 5   ;
+ document.write("A tarifa do esgoto foi de: " + mesEsgoto);
+ pulaLinha()
+ let mesLixo = mesAtual / 7  ;
+ document.write("A tarifa com coleta de lixo foi de: " + mesLixo);
+ pulaLinha()
+
+
+ }
+
+</script> 
+</body>
+</html>

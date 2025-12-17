@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>            
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head> 
+<body>
+
+  <script>
+    let ano = 2025;
+    let nome1 = " Roberto ";
+    let nome2 = " Nahyron ";
+    let nome3 = " Beatriz ";
+    let idadeRoberto = 37;
+    let idadeNahyron = 17;
+    let idadeBeatriz = 20; 
+
+     function puloLinha() {
+       document.write ("<br>");
+     }
+     function mostra (frase) {
+       document.write(frase)
+     }
+
+     mostra("A idade de " + nome1 + " é de: " + idadeRoberto);
+     puloLinha();
+     mostra("A idade de " + nome2 + " é de: " + idadeNahyron);
+     puloLinha();
+     mostra("A idade de " + nome3 + " é de: " + idadeBeatriz);
+     puloLinha(); 
+     
+
+      let média = (idadeRoberto + idadeNahyron + idadeBeatriz) / 3;
+     // A linha abaixocalcula as medidas das idades
+     mostra("A médida das idades é: " + Math.round(média));
+    (puloLinha);
+     document.write(Math.round(3 / 4)); 
+     puloLinha();
+        mostra("Olá pessoal !!");
+
+        
+
+         trabalho 6
+         let livroRepetido = prompt("quantos livros desse modelo estão disponivéis?");
+for (escolha = 1; escolha <= 1; escolha++){
+let livroEscolhido = prompt("escolha o livro:");
+if (livroEscolhido == "0"){
+break;
+}
+else if (livroEscolhido == livroIndisponivel){
+mostra("<br>" + "este livro esta indisponivel" + livroIndisponivel + "<br>");
+break;
+}
+else if (livroEscolhido >=1){
+mostra("veja outro");
+break;
+}
+}
+  </script>
+</body>
+</html>

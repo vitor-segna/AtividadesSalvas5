@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+</head>
+<style>
+    body{
+        background-color: rgb(245, 255, 181);
+    }
+</style>
+
+<body>
+     <h1 style="text-align: center;">Página de Estudos</h1>
+     <hr>
+      <p>SUBMIT</p>
+      <form method="get" action="envio_dados.php">
+        <input type="text" name="nome" placeholder="digite seu nome aqui:">
+        <input type="e-mail" name="email" placeholder="digite seu e-mail:">
+        <input type="submit" name="enviar" value="enviar">
+      </form>
+       <hr>
+     
+
+
+       <p>BUTTON</p>
+      <form>
+        <input type="button" value="Clique aqui" onclick="msg()">
+      </form>
+
+      <script>
+        function msg(){
+            alert("você clicou no botão!!");
+        }
+      </script>
+      <hr>
+
+
+
+      
+      <p>CHECKBOX</p>
+      <form>
+        <input type="checkbox" name="veiculo1" value="bicicleta">Eu tenho uma bicicleta<br>
+        <input type="checkbox" name="veiculo2" value="carro">Eu tenho um carro<br>
+        <input type="checkbox" name="veiculo3" value="moto">Eu tenho uma moto<br>
+      </form>
+      <hr>
+
+
+
+
+       <p>DEFINICAO DE CORES</p>
+       <form>
+        Selecione sua cor preferida: <input type="color" name="favcor" value="#09023">
+       </form>
+       <hr>
+
+
+
+
+       <p>DATAS</p>
+       <form>
+        Data de nascimento: <input type="data" name="nascimento">
+        <form>
+            <br>
+            Data de nascimento: <input type="datatime-local" name="bdaytime">
+        </form>
+       </form>
+        <hr>
+
+
+
+
+
+        <p>ENVIAR ANEXAR ARQUIVO</p>
+        <form>
+            <input type="file" name="arquivos">
+        </form>
+        <br>
+        <!-- para permitir selecao de multiplos arquivos -->
+         <form>
+            <input type="file" name="arquivos" multiple>
+         </form>
+         <hr>
+
+
+
+
+         <p>NÚMEROS</p>
+         <form>
+            Quantidade(entre 1/5): <input type="number" name="quantidade" min="1" max="5">
+         </form>
+        <hr>
+     
+
+        <p>SENHA</p>
+        <form>
+            <input type="password" name="senha" placeholder="Digite sua senha:">
+        </form>
+        <hr>
+
+
+
+        <p>IDADE</p>
+        <form>
+            <p>qual sua idade?</p>
+            <input type="radio" name="idade" value="18_22">18 a 22<br>
+            <input type="radio" name="idade" value="23_30">23 a 30<br>
+            <input type="radio" name="idade" value="mais31">acima de 31<br>
+        </form>
+        <hr>
+
+
+        <p>DEFINICAO NIVEL(RETO)</p>
+        <form>
+            Defina seu nível de satisfação:<br>
+            pouco satisfeito
+            <input type="range" name="satisfacao" min="0" max="10">
+            muito satisfeito
+        </form>
+        <hr>
+
+
+        <p>ESTA É UMA FORMA DE RESETAR(DEVE ESTAR DENTRO DO MESMO FORM)</p>
+        <form>
+        <label for="email">Digite seu e-mail</label>
+        <input type="email" id="email" name="email"><br>
+        <label for="pin">Digite o seu código</label>
+        <input type="text" id="pin" name="pin" maxlength="4"><br>
+        <input type="reset" value="Reset">
+        <input type="submit" value="Submit">
+        </form>
+         <hr>
+
+
+
+        <p>PESQUISA</p>
+        <form>
+            Pesquisar: <input type="search" name="q">
+        </form>
+        <hr>
+
+
+
+        <p>ENVIAR</p>
+        <form>
+            <input type="submit" value="Enviar formulário">
+        </form>
+        <hr>
+
+
+        <p>TELEFONE</p>
+        <form>
+            Telefone: <input type="tel" name="usertel">
+        </form>
+        <hr>
+
+
+        <p>HORARIO</p>
+         Escolha o horário: <input type="time" name="usr_horario">
+         <hr>
+
+
+
+        <p>LINK</p>
+        <form>
+         LInk do seu WebSite: <input type="url" name="webpage">
+         </form>
+         <hr>
+
+
+        <p>CAMPO DE TEXTO</p>
+        <form>
+            <textarea></textarea>
+            <textarea>Area de texto com um texto inicial dentro</textarea>
+        </form>
+        <hr>
+
+
+         <p>LISTA</p>
+         <select name="Lista" id="Lista">
+            <option>Selecione uma opção</option>
+            <option>Macarrão</option>
+            <option>Pizza</option>
+            <option>Nhoque</option>
+            <option>Canelone</option>
+         </select>
+         <hr>
+
+
+       <p>FORMULÁRIO</p>
+       <fieldset>
+        <legend>Formulário</legend>
+       </fieldset>
+         <hr>
+
+
+    <!-- get= voce pega algum dado do servidor -->
+     <!-- post= voce manda algum dado para o servidor -->
+      <!-- radio= bolinha -->
+       <!-- checkbox= quadrado confere -->
+        <!-- subimit=quadrado -->
+</body>
+</html>

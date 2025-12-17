@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitor Atividade Formulário 2</title>
+</head>
+<body>
+    <h1>Pesquisa de Opinião</h1>
+    <p>Nessa pesquisa você será questionado sobre o produto X.Esse produto é vendido em todo o país nas perfumarias, lojas de departamento, internet entre outros.Responda as questões abaixo de acordo com sua opinião</p>
+    <br><br>
+
+    <fieldset>
+        <legend>Informações Pessoais</legend>
+         <input type="text" name="nome" placeholder="Digite o seu nome">
+         <br><br>
+         <input type="number" name="idade" placeholder="Digite a sua idade">
+         <br><br>
+         <input type="e-mail" name="email" placeholder="Digite o seu email">
+         <br><br>
+         <legend>Data de nascimento</legend>
+         <input type="date" name="data">
+         <br><br>
+         <legend>Digite uma senha para acessar os dados da pesquisa posteriormente:</legend>
+          <form>
+            <input type="password" name="senha" placeholder="Digite uma senha">
+        </form>
+       <br>
+ </fieldset>
+
+        <fieldset>
+            <legend>Aspecto do produto</legend>
+             <legend>Selecione a cor do produto após 6 messes do uso:</legend>
+              <form>
+           <input type="color" name="favcor" value="#09023">
+       </form>
+       <br>
+       <legend>Adicione uma foto do seu produto</legend>
+       <form>
+            <input type="file" name="arquivos">
+        </form>
+        </fieldset>
+
+        <fieldset>
+            <legend>Opinião quanto a utilização</legend>
+            <legend>Você gosta do cheiro do produto?</legend>
+             <input type="radio" name="produto">Gosto Muito<br>
+            <input type="radio" name="produto" >Gosto <br>
+            <input type="radio" name="produto" >Não Sei<br>
+             <input type="radio" name="produto" >Não Gosto<br>
+              <input type="radio" name="produto" >Odeio<br>
+
+              <br><br>
+              <legend>Marque as características do produto que mais gosta</legend>
+               <form>
+               <input type="checkbox" name="caracter" value="fixar">Fixação<br>
+               <input type="checkbox" name="caracter" value="text">Textura<br>
+               <input type="checkbox" name="caracter" value="cheir">Cheiro<br>
+               <input type="checkbox" name="caracter" value="corr">Cor<br>
+               <input type="checkbox" name="caracter" value="emba">Embalagem<br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Nível de satisfação</legend>
+            <legend>Coloque nessa escala o seu nível de satisfação geral do produto</legend>
+             <form>
+                 <input type="range" name="satisfacao" min="0" max="10">
+             </form>
+        </fieldset>
+
+        <fieldset>
+            <legend>Opiniões</legend>
+            <legend>Digite abaixo sua opinião geral para esse produto</legend>
+            <textarea style="width: 50%; height: 55px;"></textarea>
+            <br>
+        </fieldset>
+        <br><br>
+
+        <form>
+            <input type="button" value="Gravar respostas" onclick="gravar()">
+        </form>
+
+
+         
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prova do Rayner: gerenciamento de estoque</title>
+</head>
+<style>
+  body {
+    justify-content: center;
+    text-align: center;
+    background-color: rgb(83, 145, 212);
+  }
+</style>
+
+<body>
+  <button onclick="estoque()">Adicionar no estoque</button>
+  <script>
+
+    alert("Estoque");
+    alert(" Maça - R$ 9\n" +
+      " Batata - R$ 13\n" +
+      " Frango - R$ 24\n" +
+      " Carne - R$ 45\n" +
+      " Morango- R$ 15\n" +
+      " Beterraba- R$ 6\n" +
+      " Laranja - R$ 17");
+
+
+    let produtos = "";
+    let valor = "";
+
+    function estoque() {
+      continuar = true;
+
+      while (continuar) {
+        produtos = prompt(" Informe quais produtos gostaria de adicionar ao estoque");
+        valor = parseInt(prompt("Defina o valor"));
+        let parar = prompt("Voce quer continuar adicionando?");
+
+        if (parar == "Não") {
+          continuar = false;
+          document.write(" Maça - R$ 9<br>" +
+            " Batata - R$ 13<br>" +
+            " Frango - R$ 24<br>" +
+            " Carne - R$ 45<br>" +
+            " Morango- R$ 15<br>" +
+            " Beterraba- R$ 6<br>" +
+            " Laranja - R$ 17");
+
+          document.write("<br>" + produtos + " - " + "R$ " + valor);
+
+        }
+
+        else if (parar == "nao") {
+          continuar = false;
+          document.write(" Maça - R$ 9<br>" +
+            " Batata - R$ 13<br>" +
+            " Frango - R$ 24<br>" +
+            " Carne - R$ 45<br>" +
+            " Morango- R$ 15<br>" +
+            " Beterraba- R$ 6<br>" +
+            " Laranja - R$ 17");
+
+          document.write("<br>" + produtos + " - " + "R$ " + valor);
+
+       
+        }
+
+        /* else if (parar != "Sim") {
+           break;
+         }
+       }*/
+        
+      }
+
+
+
+    }
+  </script>
+</body>
+
+</html>

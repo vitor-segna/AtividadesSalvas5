@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca Rayner</title>
+</head>
+
+<body>
+    <script>
+        function pulaLinha() {
+            document.write("<br><br>");
+        }
+        function mostra(frase) {
+            document.write(frase);
+            pulaLinha();
+        }
+        alert = mostra("AQUI ESTÃO TODOS OS SEUS DADOS!!!");
+        let nome = prompt(" por favor informe o seu nome:");
+        let livro = prompt(" agora informe o livro que gostaria:");
+        let dados = prompt(" em seguida informe seus dados pessoais(cpf):");
+        let devolução = prompt(" por final informe quantos dias pretende ficar com o livro para devolução:");
+        
+        mostra("informe seu nome= " + nome);
+        mostra("informe o livro que gostaria= " + livro);
+        mostra("informe seus dados pessoais(cpf)= " + dados);
+        mostra("informe quantos dias pretende ficar com o livro para devolução= " + devolução);
+
+
+        let livroDisponivel= Math.round(Math.random() * 0);
+        let livroIndisponivel = Math.round(Math.random() * 0);
+        let livroRepetido = prompt("quantos livros desse modelo estão disponivéis? ");
+        for (escolha = 1; escolha == 1; escolha++) {
+          let livroRepetido = prompt("escolha o livro:");
+            livroRepetido== 0;              
+            let estoque = 3;
+            if  (livroDisponivel == livroIndisponivel) {
+                mostra("<br>" + "este livro esta indisponivel tera que pagar multa " + livroIndisponivel + "<br>");
+                if  (livroDisponivel == livroIndisponivel) {
+                    mostra("<br>" + "este livro esta disponivel nao tera multa " + livroDisponivel + "<br>");              
+            }
+            else if (livroEscolhido >= 1) {
+                mostra("veja outro");
+            }
+        }
+    }
+    
+    </script>
+</body>
+
+</html>

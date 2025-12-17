@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>atividade Medico</title>
+</head>
+<body>
+<script>
+
+function pulaLinha() {
+      document.write("<br><br>");
+    }
+    function mostra(frase) {
+      document.write(frase);
+    }
+
+    pulaLinha()
+    alert = mostra("AQUI ESTÃO TODOS OS DADOS DO PACIENTE!!!!");
+    pulaLinha()
+    let nomePaciente = prompt("1- Por favor insira o seu nome? ");
+    mostra(" Nome do paciente :" + nomePaciente)
+    pulaLinha()
+    let idadePaciente = prompt("2- Por gentileza insira qual a sua idade? ");
+    mostra(" Idade do paciente :" + idadePaciente);
+    pulaLinha()
+    let enderecoPaciente = prompt("3- Por fim insira qual é o seu endereço? ");
+    mostra(" Endereco do paciente :" + enderecoPaciente);
+    pulaLinha()
+    let convenio = prompt("4- A consulta vai ser por convênio ou particular? ");
+    mostra(" tipo de consulta: " + convenio);
+    if (convenio == "consulta");
+    pulaLinha()
+    let convenioA = 300.00;
+    let convenioB = 250.00;
+    let convenioC = 600.00;
+    let particular = 1000.00;
+
+    function Medico() {
+      let escolhaConvenio = prompt("convenioA/médico A(R$300)\n convenioB/médico B(R$250) \n  convenioC/médico C(R$600) \n  Caso prefira o particular(R$1000) \nQual convenio deseja escolher? ");
+      if(escolhaConvenio == "convenioA"){
+        mostra("O valor da sua consulta foi de: " + convenioA);
+      }else if(escolhaConvenio == "convenioB"){
+        mostra(" O valor da sua consulta foi de: " + convenioB);
+      }else if(escolhaConvenio == "convenioC"){
+      mostra(" O valor da sua consulta foi de: " + convenioC);
+      }else if(escolhaConvenio == "particular"){
+      mostra(" O valor da sua consulta foi de: " + particular);
+      }                                                                   
+    }    
+
+
+  
+</script>   
+<button onclick="Medico()">Veja aqui os nossos médicos e os convênios:</button>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de tabuleiro adivinha</title>
+</head>
+<style>
+    body {
+        justify-content: center;
+        text-align: center;
+        background-color: rgb(199, 110, 51);
+    }
+</style>
+
+<body>
+    <script>
+
+        function pulaLinha() {
+            document.write("<br>");
+        }
+        function mostra(frase) {
+            document.write(frase);
+        }
+
+
+
+        alert("BEM-VINDO ao jogo de ADIVINHA, dúvido acertar o número que eu escondi 🔏");
+        let nomeJogador = prompt("Quantos jogadores irão jogar? (no máx 3)🚻 ");
+        alert("Vocês terão 20 chances para adivinhar o número que eu escondi, irá ter 50 números na horizontal e 50 na vertical e você deverá escolher um ao todo serão 2.500 números");
+        let coluna = prompt("Por favor insira um número para a coluna : ");
+        let linha = prompt("Agora insira um número para a linha : ");
+        let coluna2 = prompt("Por favor jogador 2 insira um número para a coluna :");
+        let linha2 = prompt("Agora jogador 2 insira um número para a linha :");
+        let coluna3 = prompt("Por favor jogador 3 insira um número para a coluna :");
+        let linha3 = prompt("Agora jogador 3 insira um número para a linha :");
+
+        let escolhaColuna = Math.round(Math.random() * 50);
+        let escolhaLinha = Math.round(Math.random() * 50);
+
+        document.write("A coluna escolhida pelo jogador 1 foi: " + coluna + " e a linha foi: " + linha);
+        pulaLinha;
+        document.write("A coluna escolhida pelo jogador 2 foi: " + coluna2 + " e a linha foi: " + linha2);
+        pulaLinha;
+        document.write("A coluna escolhida pelo jogador 3 foi: " + coluna3 + " e a linha foi: " + linha3);
+
+        if (coluna == escolhaColuna && linha == escolhaLinha){
+            alert("VOCÊ ACERTOU!");
+            pulaLinha;
+        }
+        if (coluna2 == escolhaColuna && linha2 == escolhaLinha){
+            alert("VOCÊ ACERTOU!!");
+            pulaLinha;
+        }
+        if (coluna3 == escolhaColuna && linha3 == escolhaLinha){
+            alert("VOCÊ ACERTOU!!");  
+        }
+
+
+        
+
+    </script>
+</body>
+</html>
